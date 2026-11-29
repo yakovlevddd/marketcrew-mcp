@@ -1,11 +1,13 @@
 # MarketCrew — live market data & stock analysis (MCP server)
 
-Stock prices, charts and technical analysis for 890+ US stocks, ETFs and crypto, inside Claude, ChatGPT, Cursor, VS Code or any MCP client. Ask about RSI, MACD, moving averages, support and resistance levels, earnings dates, market breadth, the VIX, bitcoin funding rates or the latest market news. The answer is built from current market data.
+[![MarketCrew MCP connector](https://glama.ai/mcp/connectors/ai.marketcrew/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/ai.marketcrew/market-data)
+
+Stock prices, charts and technical analysis for 1,200+ US stocks, ETFs, indices, futures and crypto, inside Claude, ChatGPT, Cursor, VS Code or any MCP client. Ask about RSI, MACD, moving averages, support and resistance levels, earnings dates, market breadth, the VIX, bitcoin funding rates or the latest market news. The answer is built from current market data.
 
 - **Endpoint:** `https://marketcrew.ai/mcp` (remote MCP over Streamable HTTP)
 - **No account, no API key.** Connect and ask.
 - **Read-only:** 15 tools that read market data. Nothing places trades or touches a brokerage account.
-- **Coverage:** the full S&P 500 and Nasdaq-100, popular ETFs (SPY, QQQ, sector and bond ETFs), bitcoin (BTC), ether (ETH) and the VIX. Quotes refresh every 15 minutes during US market hours.
+- **Coverage:** the full S&P 500 and Nasdaq-100, popular ETFs (SPY, QQQ, sector and bond ETFs) and large foreign ADRs; major indices (S&P 500, Nasdaq-100, Dow, Russell 2000, DAX, Nikkei, the VIX); futures (E-mini S&P 500 and Nasdaq-100, gold, silver, WTI and Brent crude); major currency pairs; bitcoin, ether, solana, XRP and BNB. Quotes refresh every 15 minutes during US market hours.
 
 ## Connect
 
@@ -81,7 +83,7 @@ Installed as a Claude plugin, this repository adds four skills on top of the con
 
 ## Limits
 
-Fair-use rate limits apply per client. Prices are delayed up to 15 minutes. Forex, futures, options chains and most non-US listings are not covered.
+Fair-use rate limits apply per client. Prices are delayed up to 15 minutes. Options chains and most non-US listings are not covered.
 
 ## Links
 
