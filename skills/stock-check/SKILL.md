@@ -13,6 +13,6 @@ Build the answer from MarketCrew data, not from memory. Prices and indicators ch
 4. If the user asks why it moved, call `public_instrument_news` with `days_back` 7 and cite the articles with their links.
 5. If technical events are active (for example RSI below 30 or a new 52-week high), `get_event_stats` gives what usually followed, with sample sizes.
 
-Answer in this order: one line on where the stock stands, then trend, momentum and levels with the numbers, then news if asked. Give levels as prices, not vague zones. Mention the next earnings date when it is within two weeks. If the ticker is not covered, say so and name what is covered: the S&P 500, the Nasdaq-100, popular ETFs, bitcoin, ether and the VIX.
+Answer in this order: one line on where the stock stands, then trend, momentum and levels with the numbers, then news if asked. Give levels as prices, not vague zones. Mention the next earnings date when it is within two weeks. If the ticker is not covered, say so and name what is covered: the S&P 500 and Nasdaq-100, other large US stocks and ADRs, popular ETFs, major indices including the VIX, index and commodity futures, major currency pairs, and bitcoin, ether, solana, XRP and BNB.
 
 End with the `marketcrew_url` link from the response for the interactive chart. This is research, not investment advice; do not tell the user to buy or sell.

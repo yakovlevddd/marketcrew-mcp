@@ -6,8 +6,8 @@ Stock prices, charts and technical analysis for 1,200+ US stocks, ETFs, indices,
 
 - **Endpoint:** `https://marketcrew.ai/mcp` (remote MCP over Streamable HTTP)
 - **No account, no API key.** Connect and ask.
-- **Read-only:** 15 tools that read market data. Nothing places trades or touches a brokerage account.
-- **Coverage:** the full S&P 500 and Nasdaq-100, popular ETFs (SPY, QQQ, sector and bond ETFs) and large foreign ADRs; major indices (S&P 500, Nasdaq-100, Dow, Russell 2000, DAX, Nikkei, the VIX); futures (E-mini S&P 500 and Nasdaq-100, gold, silver, WTI and Brent crude); major currency pairs; bitcoin, ether, solana, XRP and BNB. Quotes refresh every 15 minutes during US market hours.
+- **Read-only:** 16 tools that read market data. Nothing places trades or touches a brokerage account.
+- **Coverage:** the full S&P 500 and Nasdaq-100, popular ETFs (SPY, QQQ, sector and bond ETFs) and large foreign ADRs; major indices (S&P 500, Nasdaq-100, Dow, Russell 2000, DAX, Nikkei, the VIX); futures (E-mini S&P 500 and Nasdaq-100, gold, silver, copper, WTI and Brent crude, natural gas); major currency pairs; bitcoin, ether, solana, XRP and BNB. Quotes refresh every 15 minutes during US market hours.
 
 ## Connect
 
@@ -48,6 +48,7 @@ Or install this repository as a plugin: it adds the connector plus four skills t
 | Is gold beating the S&P 500? | Relative strength of any two tickers as a price ratio |
 | Is the market risk-on or risk-off? | S&P 500 market breadth, put/call ratios, the VIX, intermarket ratios |
 | What's the state of bitcoin? | BTC dominance, funding rates, open interest, spot bitcoin and ether ETF flows, Fear & Greed |
+| Which semiconductor stocks are oversold? | A screen of the tracked universe by theme, sector, RSI, moving averages, performance, earnings date and more |
 | What usually happens after a 52-week high? | Historical base rates for the event, with sample sizes |
 
 ## Tools
@@ -59,6 +60,7 @@ Or install this repository as a plugin: it adds the connector plus four skills t
 | `get_technical_indicators` | RSI, MACD, SMA 50/200, ATR, ADX, Stochastic, volume trend, golden and death crosses, RSI divergence |
 | `get_key_levels` | Support and resistance levels and how many times price reacted at each |
 | `get_relative_strength` | Price ratio of two tickers against its 50- and 200-day averages, with RSI and a verdict on which side leads |
+| `find_stocks` | Stock screener: filter stocks, ETFs and crypto by theme, sector, market cap, performance, RSI, moving averages, 52-week range, unusual volume, analyst upside, earnings or ex-dividend date |
 | `get_event_stats` | Historical forward returns after the technical events active on a ticker today |
 | `get_market_breadth` | Share of S&P 500 members above their 50- and 200-day moving averages |
 | `get_sentiment_data` | Cboe put/call ratios and the VIX, with contrarian extremes flagged |

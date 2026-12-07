@@ -1,8 +1,8 @@
 {
   "name": "marketcrew",
   "displayName": "MarketCrew — live market data & stock analysis",
-  "version": "1.0.1",
-  "description": "Stock prices, charts and technical analysis for 890+ US stocks, ETFs and crypto in Claude: RSI, MACD, moving averages, support and resistance, earnings dates, market breadth and sentiment, crypto context and market news. Read-only, no account or API key.",
+  "version": "1.0.2",
+  "description": "Stock prices, charts and technical analysis for 1,200+ US stocks, ETFs, indices, futures and crypto in Claude: RSI, MACD, moving averages, support and resistance, earnings dates, a stock screener, market breadth and sentiment, crypto context and market news. Read-only, no account or API key.",
   "author": {
     "name": "MarketCrew",
     "url": "https://marketcrew.ai"
@@ -10,7 +10,6 @@
   "homepage": "https://marketcrew.ai",
   "repository": "https://github.com/yakovlevddd/marketcrew-mcp",
   "license": "MIT",
-  "icon": "./icon.png",
   "privacyPolicyUrl": "https://marketcrew.ai/privacy",
   "termsOfServiceUrl": "https://marketcrew.ai/terms",
   "supportUrl": "https://marketcrew.ai/support",
@@ -27,6 +26,7 @@
     "RSI",
     "MACD",
     "support and resistance",
+    "stock screener",
     "S&P 500",
     "earnings",
     "market news",
