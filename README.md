@@ -1,41 +1,16 @@
-# MarketCrew — live market data & stock analysis (MCP server)
+# MarketCrew — live market data & stock analysis
 
-[![MarketCrew MCP connector](https://glama.ai/mcp/connectors/ai.marketcrew/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/ai.marketcrew/market-data)
+Stock prices, charts and technical analysis for 1,200+ US stocks, ETFs, indices, futures and crypto, inside Claude, ChatGPT and other AI assistants. Ask about RSI, MACD, moving averages, support and resistance levels, earnings dates, market breadth, the VIX, bitcoin funding rates or the latest market news. The answer is built from current market data.
 
-Stock prices, charts and technical analysis for 1,200+ US stocks, ETFs, indices, futures and crypto, inside Claude, ChatGPT, Cursor, VS Code or any MCP client. Ask about RSI, MACD, moving averages, support and resistance levels, earnings dates, market breadth, the VIX, bitcoin funding rates or the latest market news. The answer is built from current market data.
-
-- **Endpoint:** `https://marketcrew.ai/mcp` (remote MCP over Streamable HTTP)
 - **No account, no API key.** Connect and ask.
 - **Read-only:** 16 tools that read market data. Nothing places trades or touches a brokerage account.
 - **Coverage:** the full S&P 500 and Nasdaq-100, popular ETFs (SPY, QQQ, sector and bond ETFs) and large foreign ADRs; major indices (S&P 500, Nasdaq-100, Dow, Russell 2000, DAX, Nikkei, the VIX); futures (E-mini S&P 500 and Nasdaq-100, gold, silver, copper, WTI and Brent crude, natural gas); major currency pairs; bitcoin, ether, solana, XRP and BNB. Quotes refresh every 15 minutes during US market hours.
 
 ## Connect
 
-**Claude** (claude.ai, Desktop, mobile, Cowork): open [MarketCrew in the Claude directory](https://claude.ai/directory/connectors/marketcrew) and click Connect.
-
-**ChatGPT** (web, desktop, mobile and Codex): open [MarketCrew in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6adaf4980784819188aebb300d31db0e) and click Connect.
-
-**Claude Code:**
-
-```bash
-claude mcp add --transport http marketcrew https://marketcrew.ai/mcp
-```
-
-Or install this repository as a plugin: it adds the connector plus four skills that teach Claude a full stock check, a market check, a crypto check and an asset comparison.
-
-**Cursor** (`~/.cursor/mcp.json`):
-
-```json
-{ "mcpServers": { "marketcrew": { "url": "https://marketcrew.ai/mcp" } } }
-```
-
-**VS Code** (`.vscode/mcp.json`):
-
-```json
-{ "servers": { "marketcrew": { "type": "http", "url": "https://marketcrew.ai/mcp" } } }
-```
-
-**Any other MCP client:** add a remote server with the URL `https://marketcrew.ai/mcp`, transport Streamable HTTP, no authentication.
+- **Claude:** open [MarketCrew in the Claude directory](https://claude.ai/directory/connectors/marketcrew) and click Connect.
+- **ChatGPT:** open [MarketCrew in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6adaf4980784819188aebb300d31db0e) and click Connect.
+- **Other assistants and code editors:** see [all the ways to connect](https://marketcrew.ai/connect).
 
 ## What you can ask
 
@@ -70,13 +45,13 @@ Or install this repository as a plugin: it adds the connector plus four skills t
 | `public_instrument_news` | Recent news for a ticker with summaries and source links |
 | `public_search_news` | Search recent market news by topic |
 | `get_ta_methodology` | Reference passages on reading technical indicators |
-| `get_monitoring_options` | How to set up price alerts on marketcrew.ai |
+| `get_monitoring_options` | How to set up price alerts with MarketCrew |
 
-Answers include a link to the instrument's page on [marketcrew.ai](https://marketcrew.ai) with an interactive chart.
+Answers include a link to the instrument's page on the MarketCrew website with an interactive chart.
 
-## Plugin skills
+## Skills
 
-Installed as a Claude plugin, this repository adds four skills on top of the connector:
+As a Claude plugin, MarketCrew adds four skills on top of the connector:
 
 - **stock-check:** price, trend, RSI and MACD, support and resistance, next earnings date and news for one ticker
 - **market-check:** risk-on or risk-off posture, market breadth, put/call ratios, the VIX and the macro backdrop
@@ -89,10 +64,10 @@ Fair-use rate limits apply per client. Prices are delayed up to 15 minutes. Opti
 
 ## Links
 
-- Website: [marketcrew.ai](https://marketcrew.ai) · [all the ways to connect](https://marketcrew.ai/connect)
-- [Support](https://marketcrew.ai/support): support@marketcrew.ai
-- [Privacy policy](https://marketcrew.ai/privacy) · [Terms](https://marketcrew.ai/terms)
-- MCP Registry: `ai.marketcrew/market-data`
+- [Website](https://marketcrew.ai)
+- [Support](https://marketcrew.ai/support)
+- [Privacy policy](https://marketcrew.ai/privacy)
+- [Terms](https://marketcrew.ai/terms)
 
 Research and education, not investment advice.
 
